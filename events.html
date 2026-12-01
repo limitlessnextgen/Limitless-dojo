@@ -29,6 +29,19 @@
         letter-spacing:.08em;
       }
     }
+  
+    #upcoming .next-grid{width:100%;margin:0;align-items:start}
+    #upcoming .camp-credentials{padding-inline-start:1.2em;line-height:1.65}
+    #upcoming .camp-prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:18px 0}
+    #upcoming .camp-prices>div{border:1px solid rgba(255,255,255,.28);padding:15px}
+    #upcoming .camp-prices strong{display:block;font-size:1.5rem}
+    #upcoming .camp-prices span{display:block;font-size:.85rem}
+    #upcoming .camp-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+    #upcoming .camp-photos:has(figure:not([hidden])){margin-top:32px}
+    #upcoming .camp-photos figure{margin:0;min-width:0;background:#100e0f}
+    #upcoming .camp-photos figure[hidden]{display:none}
+    #upcoming .camp-photos img{display:block;width:100%;height:clamp(230px,32vw,400px);object-fit:contain}
+    #upcoming .camp-photos figcaption{padding:10px 12px;font-size:.85rem;color:#fff}
   </style>
   <script src="script.js" defer></script>
   <script src="movement-nav.js" defer></script>
@@ -42,7 +55,53 @@
 
     <div class="movement-ribbon">Athlete-first competition · Independent platforms · Community energy · Sponsor-ready storytelling</div>
 
-    <section class="section plum" id="upcoming"><div class="wrap next-grid"><div><p class="eyebrow">Upcoming</p><h2 class="display section-title">Rip &amp; Roll Surf + BJJ Retreat.</h2></div><div><p class="lead"><strong>Official Partner · Rip &amp; Roll</strong></p><p>Join Rip &amp; Roll for six days of Brazilian Jiu-Jitsu, surfing and community on Morocco’s coast.</p><p><strong>23–28 November 2026</strong></p><div class="actions"><a class="btn light" href="https://www.ripandrollcamp.com/" target="_blank" rel="noopener">Visit Rip &amp; Roll ↗</a><a class="btn light" href="https://wa.me/212728816850?text=Hello%20Go%20Limitless%2C%20I%20would%20like%20information%20about%20the%20Rip%20and%20Roll%20retreat.">Ask Go Limitless</a></div></div></section>
+    <section class="section plum" id="upcoming" aria-labelledby="camp-title">
+      <div class="wrap">
+        <p class="eyebrow">Featured upcoming event · 15–16 January 2027</p>
+        <div class="next-grid">
+          <div>
+            <h2 class="display section-title" id="camp-title">Mariusz “Hetman” Domasat.</h2>
+            <p class="lead"><strong>Two-day BJJ &amp; submission fighting training camp</strong></p>
+            <p><strong>15 &amp; 16 January 2027</strong><br>Limitless Dojo · Tamraght, Morocco</p>
+            <p>Our first-ever two-day training camp welcomes world-class champion Mariusz “Hetman” Domasat to Limitless Dojo. Competing, coaching and refereeing at the highest level, he now brings that experience to Tamraght.</p>
+            <p>Training will cover leg locks, ADCC competition preparation and much more.</p>
+            <p class="lead"><strong>Train. Evolve. Go Limitless.</strong></p>
+          </div>
+          <div>
+            <h3>World-class experience</h3>
+            <ul class="camp-credentials">
+              <li>3rd-degree BJJ black belt &amp; Judo black belt</li>
+              <li>2× ADCC World Masters Pro Champion</li>
+              <li>3× ADCC European Champion</li>
+              <li>207 professional matches · 184 wins · 175 by submission</li>
+              <li>Absolute &amp; Pro Champion in 9 countries</li>
+              <li>International ADCC Class A referee, having refereed Gordon Ryan vs André Galvão</li>
+            </ul>
+            <h3>Camp passes</h3>
+            <p>One-day and two-day passes available. We remain committed to making world-class training accessible to our community.</p>
+            <div class="camp-prices">
+              <div><strong>150 MAD</strong><span>Per seminar · Moroccan residents</span></div>
+              <div><strong>300 MAD</strong><span>Per seminar · Expats</span></div>
+            </div>
+            <p><strong>Limited spaces available.</strong> Contact us to reserve your place or ask about the schedule and passes.</p>
+            <div class="actions"><a class="btn gold" href="https://wa.me/212728816850?text=Hello%20Go%20Limitless%2C%20I%20would%20like%20to%20book%20the%20Mariusz%20Domasat%20training%20camp%20on%2015%E2%80%9316%20January%202027.">Book via WhatsApp ↗</a></div>
+          </div>
+        </div>
+        <div class="camp-photos" id="camp-photos">
+          <figure hidden><img src="assets/domasat-portrait.jpg" alt="Guest instructor portrait with championship belts and medals"><figcaption>Championship experience</figcaption></figure>
+          <figure hidden><img src="assets/domasat-grappling.jpg" alt="Submission grappling competition action"><figcaption>Elite-level submission grappling</figcaption></figure>
+          <figure hidden><img src="assets/domasat-referee.jpg" alt="Referee officiating a major grappling match"><figcaption>International competition officiating</figcaption></figure>
+        </div>
+        <script>
+          document.querySelectorAll('#camp-photos figure').forEach(function(figure) {
+            var img = figure.querySelector('img');
+            function show() { if (img.naturalWidth) figure.hidden = false; }
+            img.addEventListener('load', show);
+            if (img.complete) show();
+          });
+        </script>
+      </div>
+    </section>
 
     <section class="section"><div class="wrap intro-grid"><div><p class="eyebrow">Flagship competition</p><h2 class="display section-title">Limitless Beach Wrestling.</h2><div class="rule"></div></div><div><p class="lead">Four independent beach wrestling and grappling competitions have already created a stage for local and international athletes.</p><p>Each edition is built around the athletes: individual match focus, walkouts, interviews, community energy and opportunities to compete, be seen and create new pathways.</p><p><strong>Edition 5 returns January 2027.</strong></p></div></div><div class="wrap stats"><div class="stat"><strong>4</strong><span>Competitions completed</span></div><div class="stat"><strong>2</strong><span>Official athlete sponsorships created</span></div><div class="stat"><strong>2027</strong><span>Edition 5 returns</span></div></div></section>
 
