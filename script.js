@@ -454,10 +454,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const pricingLink = createLink('pricing.html', 'Pricing', { current: isPricingPage });
 
-    const teamGroup = createGroup('Meet the Team', [
-      { href: 'coaches.html', label: 'Meet the Team', paths: ['/coaches.html'] },
-      { href: 'coaching.html', label: 'Coaching', paths: ['/coaching.html'] }
-    ], ['/coaches.html', '/coaching.html']);
+    const teamGroup = createLink('founder.html', 'Founder & Coach', { current: path.endsWith('/founder.html') });
 
     const communityGroup = createGroup('Community', [
       { href: 'community.html', label: 'Community', paths: ['/community.html'] },
@@ -466,9 +463,9 @@ document.addEventListener('DOMContentLoaded', () => {
     ], ['/community.html', '/events.html']);
 
     const storyGroup = createGroup('Our Story', [
-      { href: 'founder.html', label: 'Founder', paths: ['/founder.html'] },
+      { href: 'movement.html', label: 'I Am Limitless', paths: ['/movement.html'] },
       { href: 'nextgen.html', label: 'Limitless Next Gen · Nonprofit', paths: ['/nextgen.html'] }
-    ], ['/founder.html', '/nextgen.html']);
+    ], ['/movement.html', '/nextgen.html']);
 
     [trainGroup, pricingLink, teamGroup, communityGroup, storyGroup]
       .forEach((item) => nav.appendChild(item));

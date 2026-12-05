@@ -8,12 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
       ['timetable.html', 'Timetable'],
       ['pricing.html', 'Pricing'],
       ['movement.html', 'Story'],
+      ['founder.html', 'Founder & Coach'],
       ['nextgen.html', 'Community']
     ];
 
     const isCurrent = (href, label) => {
       if (path.endsWith(`/${href}`)) return true;
-      if (label === 'Story' && path.endsWith('/founder.html')) return true;
       return false;
     };
 
@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
         closingBand.innerHTML = `
           <div class="wrap next-grid">
             <div><p class="eyebrow">Built locally</p><h2 class="display section-title">Rooted in Tamraght. Growing through real work.</h2></div>
-            <div><p class="lead">Danielle’s focus is to strengthen Go Limitless in Morocco through training, community, events and carefully chosen collaborations.</p><div class="actions"><a class="btn gold" href="movement.html">Read the story</a><a class="btn light" href="coaching.html">Work with Danielle</a></div></div>
+            <div><p class="lead">Danielle’s focus is to strengthen Go Limitless in Morocco through training, community, events and carefully chosen collaborations.</p><div class="actions"><a class="btn gold" href="movement.html">Read the story</a><a class="btn light" href="founder.html#coaching">Work with Danielle</a></div></div>
           </div>
         `;
       }
