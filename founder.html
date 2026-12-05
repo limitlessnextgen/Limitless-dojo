@@ -74,6 +74,22 @@
         font-size:.96rem;
       }
     }
+
+    .founder-page .expedition-heading{max-width:780px;margin-bottom:clamp(24px,4vw,44px)}
+    .founder-page .expedition-heading .lead{max-width:700px}
+    .founder-page .expedition-card{border:1px solid rgba(190,152,81,.35);padding:clamp(20px,4vw,42px);margin-top:24px;border-radius:4px}
+    .founder-page .expedition-card h3{font-size:clamp(1.8rem,4.2vw,3.2rem);line-height:1.05;margin:10px 0 16px}
+    .founder-page .expedition-sahara{display:grid;grid-template-columns:1fr;gap:clamp(20px,4vw,42px);align-items:center}
+    .founder-page .expedition-sahara.has-photo{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+    .founder-page .expedition-photo{display:none;margin:0}
+    .founder-page .expedition-sahara.has-photo .expedition-photo{display:block}
+    .founder-page .expedition-photo img{display:block;width:100%;height:auto;border-radius:3px}
+    .founder-page .expedition-clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 12px;max-width:560px}
+    .founder-page .expedition-clock div{border:1px solid rgba(190,152,81,.45);padding:14px 4px;text-align:center;background:rgba(190,152,81,.06)}
+    .founder-page .expedition-clock strong{display:block;font-size:clamp(1.25rem,4.5vw,2.65rem);font-variant-numeric:tabular-nums;line-height:1.2;color:var(--gold-light,#e5c78f)}
+    .founder-page .expedition-clock span{display:block;font-size:clamp(.58rem,1.7vw,.75rem);text-transform:uppercase;letter-spacing:.06em}
+    .founder-page .expedition-closing{margin-top:36px;max-width:760px}
+    @media(max-width:760px){.founder-page .expedition-sahara.has-photo{grid-template-columns:1fr}.founder-page .expedition-clock{gap:5px}}
   </style>
   <script type="application/ld+json">
   {
@@ -153,6 +169,72 @@
         <figure class="photo-frame"><img loading="lazy" src="assets/danielle-womens-strength.webp" alt="Danielle Askari coaching women"><figcaption>Coaching · Community</figcaption></figure>
       </div>
     </section>
+
+    <section class="section dark" id="expeditions-2027" aria-labelledby="expedition-title">
+      <div class="wrap">
+        <div class="expedition-heading">
+          <p class="eyebrow">The founder's journey · Planned expeditions</p>
+          <h2 class="display section-title" id="expedition-title">Limitless Without Borders.</h2>
+          <p class="eyebrow">2027 | My year of Misogi</p>
+          <p class="lead"><em>In pursuit of an extraordinary life. On my terms.</em></p>
+          <p>Go Limitless was never intended to be confined to four walls. It is a philosophy, a way of life and a belief that our circumstances do not have to define our possibilities.</p>
+          <p>In 2027, I intend to take that philosophy beyond borders, taking <a href="nextgen.html">Limitless Next Gen</a> with me and using adventure as a platform to create opportunities for others.</p>
+        </div>
+        <article class="expedition-card expedition-sahara">
+          <figure class="expedition-photo"><img src="assets/danielle-baki-sahara.jpg" loading="lazy" alt="Danielle and Baki together at sunset" onload="this.closest('.expedition-sahara').classList.add('has-photo')" onerror="this.closest('figure').hidden=true"></figure>
+          <div>
+            <p class="eyebrow">Challenge 01 · Sahara cycling expedition</p>
+            <h3>Two bad knees. Four tiny paws.</h3>
+            <p class="lead"><strong>31 March 2027 · 1,500 km</strong><br>Tamraght to the Mauritanian border</p>
+            <p>Just months after major knee surgery, my four-legged adventure companion Baki and I plan to set off from Tamraght towards the Mauritanian border.</p>
+            <p><strong>One woman. One dog. One bike. One tent.</strong></p>
+            <p>Along the way, we aim to take Limitless Next Gen beyond the walls of the dojo, connecting with communities and promoting access to sport, education and opportunity without barriers.</p>
+            <div class="expedition-countdown" aria-labelledby="sahara-countdown-title">
+              <p class="eyebrow" id="sahara-countdown-title">Countdown to departure</p>
+              <div class="expedition-clock" role="timer" aria-label="Time until planned departure on 31 March 2027">
+                <div><strong id="sahara-days">—</strong><span>Days</span></div>
+                <div><strong id="sahara-hours">—</strong><span>Hours</span></div>
+                <div><strong id="sahara-minutes">—</strong><span>Minutes</span></div>
+                <div><strong id="sahara-seconds">—</strong><span>Seconds</span></div>
+              </div>
+              <p id="sahara-countdown-status">Planned departure · 31.03.2027</p>
+              <noscript><p>Departure planned for 31 March 2027.</p></noscript>
+            </div>
+          </div>
+        </article>
+        <article class="expedition-card">
+          <p class="eyebrow">Challenge 02 · Tanzania</p>
+          <h3>Kilimanjaro.</h3>
+          <p class="lead"><strong>August 2027 · 5,895m</strong></p>
+          <p>Celebrating my birthday with the ambition of standing on the roof of Africa.</p>
+          <p>An expedition with a purpose far greater than reaching the summit. My ambition is to use this journey to create opportunities for others who might never otherwise have access to such extraordinary experiences.</p>
+        </article>
+        <div class="expedition-closing">
+          <p class="eyebrow">More than an adventure</p>
+          <p class="lead">From the sands of the Sahara to the highest mountain in Africa, these planned expeditions represent everything Go Limitless stands for.</p>
+          <p>Adventure. Resilience. Community. Opportunity.</p>
+          <div class="quote">Limitless is not just something I founded. It's something I live.</div>
+          <p class="eyebrow">One life. No borders. Go Limitless.</p>
+          <p><small>Expeditions are planned and subject to medical clearance and final arrangements.</small></p>
+        </div>
+      </div>
+    </section>
+    <script>
+      (() => {
+        const target = Date.parse('2027-03-31T00:00:00+01:00');
+        const ids = ['sahara-days','sahara-hours','sahara-minutes','sahara-seconds'];
+        const elements = ids.map(id => document.getElementById(id));
+        const status = document.getElementById('sahara-countdown-status');
+        function tick() {
+          const seconds = Math.max(0, Math.floor((target - Date.now()) / 1000));
+          const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60];
+          elements.forEach((el, i) => { el.textContent = String(values[i]).padStart(2, '0'); });
+          if (seconds === 0) status.textContent = 'Planned departure date reached · Follow the journey';
+        }
+        tick();
+        setInterval(tick, 1000);
+      })();
+    </script>
   </main>
 
   <footer class="site-footer"><div class="wrap footer-grid"><div><a class="wordmark" href="index.html">Go <span>Limitless</span></a><p class="footer-motto">Train · Evolve · Go Limitless</p><p>Tamraght · Agadir · Morocco<br>© 2026 Go Limitless</p></div><div class="footer-links"><a href="classes.html">Train</a><a href="movement.html">Story</a><a href="nextgen.html">Community</a><a href="events.html">Events</a></div></div></footer>
