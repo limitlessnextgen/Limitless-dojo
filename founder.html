@@ -220,7 +220,18 @@
           <div>
           <p class="eyebrow">Challenge 02 · Tanzania</p>
           <h3>Kilimanjaro.</h3>
-          <p class="lead"><strong>August 2027 · 5,895m</strong></p>
+          <p class="lead"><strong>14 August 2027 · 5,895m</strong></p>
+          <div class="expedition-countdown" aria-labelledby="kilimanjaro-countdown-title">
+            <p class="eyebrow" id="kilimanjaro-countdown-title">Countdown to Kilimanjaro</p>
+            <div class="expedition-clock" role="timer" aria-label="Time until planned Kilimanjaro expedition on 14 August 2027">
+              <div><strong id="kilimanjaro-days">—</strong><span>Days</span></div>
+              <div><strong id="kilimanjaro-hours">—</strong><span>Hours</span></div>
+              <div><strong id="kilimanjaro-minutes">—</strong><span>Minutes</span></div>
+              <div><strong id="kilimanjaro-seconds">—</strong><span>Seconds</span></div>
+            </div>
+            <p id="kilimanjaro-countdown-status">Planned expedition · 14.08.2027</p>
+            <noscript><p>Expedition planned for 14 August 2027.</p></noscript>
+          </div>
           <p>Celebrating my birthday with the ambition of standing on the roof of Africa.</p>
           <p>An expedition with a purpose far greater than reaching the summit. My ambition is to use this journey to create opportunities for others who might never otherwise have access to such extraordinary experiences.</p>
           </div>
@@ -248,7 +259,19 @@
           if (seconds === 0) status.textContent = 'Planned departure date reached · Follow the journey';
         }
         tick();
-        setInterval(tick, 1000);
+
+        const kilimanjaroTarget = Date.parse('2027-08-14T00:00:00+03:00');
+        const kilimanjaroIds = ['kilimanjaro-days','kilimanjaro-hours','kilimanjaro-minutes','kilimanjaro-seconds'];
+        const kilimanjaroElements = kilimanjaroIds.map(id => document.getElementById(id));
+        const kilimanjaroStatus = document.getElementById('kilimanjaro-countdown-status');
+        function tickKilimanjaro() {
+          const seconds = Math.max(0, Math.floor((kilimanjaroTarget - Date.now()) / 1000));
+          const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60];
+          kilimanjaroElements.forEach((el, i) => { el.textContent = String(values[i]).padStart(2, '0'); });
+          if (seconds === 0) kilimanjaroStatus.textContent = 'Planned expedition date reached · Follow the journey';
+        }
+        tickKilimanjaro();
+        setInterval(() => { tick(); tickKilimanjaro(); }, 1000);
       })();
     </script>
   </main>
