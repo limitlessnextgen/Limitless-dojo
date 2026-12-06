@@ -10,7 +10,7 @@
   <meta property="og:description" content="From 500 MAD of second-hand mats to a locally built sport and community platform in Tamraght, Morocco.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://golimitless.ma/founder.html">
-  <meta property="og:image" content="https://golimitless.ma/assets/founder-danielle-askari.jpg">
+  <meta property="og:image" content="https://golimitless.ma/assets/danielle-founder-coach.jpeg">
   <title>Danielle Askari | Meet the Founder &amp; Coach | Go Limitless</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="responsive.css">
@@ -75,6 +75,14 @@
       }
     }
 
+    .founder-page .founder-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .founder-page .founder-community-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,28px);margin:clamp(22px,4vw,42px) 0}
+    .founder-page .founder-community-gallery img{display:block;width:100%;height:auto;border-radius:3px}
+    .founder-page .founder-impact-intro{max-width:760px}
+    .founder-page .founder-support{border:1px solid rgba(190,152,81,.45);padding:clamp(22px,4vw,42px);margin-top:clamp(22px,4vw,42px);background:rgba(190,152,81,.05)}
+    .founder-page .founder-support .section-title{font-size:clamp(2rem,4vw,3.3rem)}
+    @media(max-width:900px){.founder-page .founder-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.founder-page .founder-gallery,.founder-page .founder-community-gallery{grid-template-columns:1fr}}
     .founder-page .expedition-heading{max-width:780px;margin-bottom:clamp(24px,4vw,44px)}
     .founder-page .expedition-heading .lead{max-width:700px}
     .founder-page .expedition-card{border:1px solid rgba(190,152,81,.35);padding:clamp(20px,4vw,42px);margin-top:24px;border-radius:4px}
@@ -107,7 +115,7 @@
     "name":"Danielle Askari",
     "jobTitle":"Founder, Coach and Community Organiser",
     "url":"https://golimitless.ma/founder.html",
-    "image":"https://golimitless.ma/assets/founder-danielle-askari.jpg",
+    "image":"https://golimitless.ma/assets/danielle-founder-coach.jpeg",
     "founder":{"@type":"Organization","name":"Go Limitless"},
     "homeLocation":{"@type":"Place","name":"Tamraght, Morocco"},
     "sameAs":["https://www.instagram.com/dannii_askari/"]
@@ -122,7 +130,7 @@
 
   <main id="main">
     <section class="page-hero movement-hero">
-      <img src="assets/founder-danielle-askari.jpg" alt="Danielle Askari, founder of Go Limitless" style="object-position:center 35%">
+      <img src="assets/danielle-founder-coach.jpeg" alt="Danielle Askari, founder and coach" style="object-position:center 35%">
       <div class="wrap page-hero-content">
         <p class="eyebrow">Meet the founder &amp; coach</p>
         <h1 class="display">Danielle<br>Askari.</h1>
@@ -136,7 +144,7 @@
 
     <section class="section" id="about">
       <div class="wrap founder-authority">
-        <figure class="photo-frame portrait-frame"><img loading="lazy" src="assets/danielle-coach-portrait.webp" alt="Danielle Askari, founder and coach"><figcaption>Danielle Askari · Founder &amp; Coach</figcaption></figure>
+        <figure class="photo-frame portrait-frame"><img loading="lazy" src="assets/danielle-founder-coach.jpeg" alt="Danielle Askari, founder and coach"><figcaption>Danielle Askari · Founder &amp; Coach</figcaption></figure>
         <div>
           <p class="eyebrow">01 · Who I am</p>
           <h2 class="display section-title">From bodybuilding to ultra adventures.</h2>
@@ -150,6 +158,7 @@
         <figure class="photo-frame"><img loading="lazy" src="assets/danielle-bodybuilding.webp" alt="Danielle during her bodybuilding years"><figcaption>Bodybuilding · The foundation</figcaption></figure>
         <figure class="photo-frame"><img loading="lazy" src="assets/danielle-strength-training.webp" alt="Danielle strength training"><figcaption>Strength · Reinvention</figcaption></figure>
         <figure class="photo-frame"><img loading="lazy" src="assets/danielle-martial-arts.webp" alt="Danielle at Limitless Dojo"><figcaption>Martial arts · Adaptation</figcaption></figure>
+        <figure class="photo-frame"><img loading="lazy" src="assets/danielle-recovery-baki.jpeg" alt="Danielle recovering at home with Baki after knee surgery"><figcaption>Recovery · Finding my way back</figcaption></figure>
       </div>
     </section>
 
@@ -163,7 +172,27 @@
           <p><strong>Limitless is about what we make possible for others, not just what we achieve ourselves.</strong></p>
           <div class="actions"><a class="btn gold" href="classes.html">Explore training</a><a class="btn light" href="nextgen.html">Limitless Next Gen</a></div>
         </div>
-        <figure class="photo-frame"><img loading="lazy" src="assets/brand-community.jpg" alt="The Go Limitless community in Tamraght"><figcaption>From a rooftop to a community</figcaption></figure>
+        <figure class="photo-frame"><img loading="lazy" src="assets/limitless-community-fitness.jpeg" alt="Danielle with community members at a coastal Limitless training event in Morocco"><figcaption>From a rooftop to a community</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="community-impact" aria-labelledby="community-impact-title">
+      <div class="wrap">
+        <div class="founder-impact-intro">
+          <p class="eyebrow">Sport · Community · Opportunity</p>
+          <h2 class="display section-title" id="community-impact-title">Limitless in action.</h2>
+          <p class="lead">From coaching and women’s training to community events, sport brings people together and creates room to grow.</p>
+        </div>
+        <div class="founder-community-gallery">
+          <figure class="photo-frame"><img loading="lazy" src="assets/limitless-women-event.jpeg" alt="Danielle leading a women's fitness session at a community sports event in Morocco"><figcaption>Women training together · Community event</figcaption></figure>
+          <figure class="photo-frame"><img loading="lazy" src="assets/limitless-youth-padwork.jpeg" alt="Danielle coaching a young participant in boxing padwork at a community event"><figcaption>Coaching the next generation</figcaption></figure>
+        </div>
+        <div class="founder-support">
+          <p class="eyebrow">Limitless Without Borders</p>
+          <h2 class="display section-title">Help local sport go further.</h2>
+          <p class="lead">Join our community events or explore ways to support Limitless Next Gen. Your support helps create more opportunities for local people to take part in sport.</p>
+          <div class="actions"><a class="btn gold" href="events.html">Join a community event</a><a class="btn light" href="media-partnerships.html#opportunities">Support our work</a></div>
+        </div>
       </div>
     </section>
 
