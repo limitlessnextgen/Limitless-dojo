@@ -85,6 +85,9 @@
     .founder-page .expedition-sahara.has-photo .expedition-photo{display:block}
     .founder-page .expedition-photo img{display:block;width:100%;max-width:320px;height:auto;margin-inline:auto;border-radius:3px}
     .founder-page .expedition-photo figcaption{font-size:.8rem;text-align:center;margin-top:10px}
+    .founder-page .expedition-kilimanjaro.has-photo{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,42px);align-items:center}
+    .founder-page .expedition-kilimanjaro.has-photo .expedition-photo{display:block}
+    @media(max-width:760px){.founder-page .expedition-kilimanjaro.has-photo{grid-template-columns:1fr}}
     .founder-page .founder-gallery{margin-top:clamp(22px,4vw,42px)}
     .founder-page .founder-coaching-details{display:grid;gap:14px;margin:24px 0}
     .founder-page .founder-coaching-details h3{font-size:1.05rem;margin:0 0 4px}
@@ -212,12 +215,15 @@
             </div>
           </div>
         </article>
-        <article class="expedition-card">
+        <article class="expedition-card expedition-kilimanjaro">
+          <figure class="expedition-photo"><img src="assets/kilimanjaro-2027.jpg" width="787" height="1185" decoding="async" onload="this.closest('article').classList.add('has-photo')" alt="A giraffe on the savannah beneath Mount Kilimanjaro"><figcaption>Mount Kilimanjaro · Tanzania</figcaption></figure>
+          <div>
           <p class="eyebrow">Challenge 02 · Tanzania</p>
           <h3>Kilimanjaro.</h3>
           <p class="lead"><strong>August 2027 · 5,895m</strong></p>
           <p>Celebrating my birthday with the ambition of standing on the roof of Africa.</p>
           <p>An expedition with a purpose far greater than reaching the summit. My ambition is to use this journey to create opportunities for others who might never otherwise have access to such extraordinary experiences.</p>
+          </div>
         </article>
         <div class="expedition-closing">
           <p class="eyebrow">More than an adventure</p>
