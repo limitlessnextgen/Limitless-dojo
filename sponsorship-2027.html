@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go Limitless | Expedition Sponsorship 2027</title>
+<style>
+:root{--ink:#151514;--muted:#625e55;--paper:#f4efe5;--gold:#d6ad61;--line:#d8d0c1;--dark:#191917;--white:#fffaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit}button,a{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #bf8731;outline-offset:4px}
+.shell{width:min(1300px,calc(100% - 100px));margin:auto}
+header{background:var(--ink);color:var(--white);border-bottom:1px solid #3b3933;position:relative;z-index:2}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1.5px;text-decoration:none;white-space:nowrap}.logo span{color:var(--gold)}
+nav{display:flex;gap:26px;align-items:center}nav a{font-size:13px;text-decoration:none;color:#e2dcd0}nav a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid #555146;border-radius:30px;padding:3px;gap:2px}.lang button{border:0;background:transparent;color:#d8d1c4;border-radius:20px;padding:7px 11px;font-size:11px;font-weight:bold}.lang button.active{background:var(--gold);color:var(--ink)}
+.hero{background:var(--ink);color:var(--white);overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;min-height:560px;max-width:1600px;margin:auto}
+.hero-copy{padding:clamp(45px,6.5vw,100px) 30px 55px max(50px,calc((100vw - 1300px)/2));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.kicker,.eyebrow{font-size:11px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;line-height:1.5}
+.kicker{color:var(--gold);display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:28px;height:2px;background:var(--gold)}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(51px,6.5vw,108px);line-height:.98;letter-spacing:-.065em;margin:24px 0 19px}h1 em{color:var(--gold);font-weight:normal}
+.hero-copy .intro{max-width:530px;color:#d9d2c5;font-size:clamp(17px,1.5vw,21px);line-height:1.55}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:15px 20px;border-radius:3px;font-size:14px;font-weight:700;min-height:48px;border:1px solid transparent}.primary{background:var(--gold);color:var(--ink)}.outline{border-color:#736b5b;color:var(--white);background:transparent}.btn:hover{filter:brightness(1.12)}
+.hero-photo{position:relative;min-height:560px;background:#39382f;overflow:hidden}.hero-photo img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 47%}.hero-photo:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65));pointer-events:none}
+.photo-tag{position:absolute;bottom:26px;left:28px;z-index:1;color:white;font-size:12px;letter-spacing:1.3px;text-transform:uppercase}
+.stats{background:var(--gold);color:#211b10}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr)}.stat{padding:20px 25px;border-right:1px solid #ae8744}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;font-family:Georgia,serif;font-size:clamp(22px,2.6vw,36px);font-weight:normal}.stat small{font-size:10px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
+section.block{padding:clamp(48px,7vw,100px) 0}.eyebrow{color:#8b6126;margin-bottom:15px}
+h2{font:normal clamp(36px,4.8vw,70px)/1.04 Georgia,serif;letter-spacing:-.045em;margin-bottom:20px}
+p{font-size:16px;line-height:1.65}.story{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:center}
+.story-image{height:410px;position:relative;overflow:hidden;background:#ddd1bc}.story-image img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.caption{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.copy p+p{margin-top:14px}
+.dark{background:var(--dark);color:var(--white)}.dark .eyebrow{color:var(--gold)}.dark p{color:#d0c9bb}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.card{border:1px solid var(--line);padding:25px;background:#faf6ed;min-height:180px}.card .num{font:normal 23px Georgia,serif;color:#956b30;display:block;margin-bottom:18px}.card h3{font:normal 25px/1.15 Georgia,serif;margin-bottom:10px}.card p{font-size:14px;color:var(--muted)}
+.purpose{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}.purpose article{border-top:1px solid #655c4b;padding-top:20px}.purpose h3{font:normal 27px Georgia,serif;margin-bottom:10px}
+.calendar{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.event{border:1px solid var(--line);display:grid;grid-template-columns:115px 1fr;min-height:145px;background:#faf6ed}.event img{width:100%;height:100%;max-height:180px;object-fit:cover}.event div{padding:18px}.event h3{font:normal 22px Georgia,serif;margin:5px 0}.event p{font-size:13px;color:var(--muted)}
+.contact{background:#dfc087;padding:50px 0}.contact .shell{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact h2{margin-bottom:5px}.contact .primary{background:var(--ink);color:var(--white)}
+footer{background:var(--ink);color:#d5cebf;padding:27px 0;font-size:13px}footer .shell{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.print-pack{display:none}
+@media(max-width:800px){.shell{width:calc(100% - 36px)}.nav{height:62px}nav{display:none}.hero-inner{grid-template-columns:1fr}.hero-copy{padding:38px 22px 34px}.hero-photo{min-height:390px;max-height:500px}.hero-photo img{object-position:center 42%}.story{grid-template-columns:1fr}.story-image{height:330px}.cards,.purpose{grid-template-columns:1fr}.calendar{grid-template-columns:1fr}.stat{padding:15px 9px}.stat small{font-size:9px;letter-spacing:.5px}.stat strong{font-size:22px}.cards{gap:10px}.card{min-height:0}.photo-tag{left:18px}}
+@media print{
+@page{size:A4;margin:0}
+body{background:var(--paper);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body>header,body>main,body>footer{display:none!important}.print-pack{display:block}
+.sheet{width:210mm;height:297mm;overflow:hidden;padding:17mm;position:relative;page-break-after:always;background:var(--paper);color:var(--ink)}
+.sheet:last-child{page-break-after:auto}.sheet.dark{background:var(--dark);color:var(--white)}
+.sheet h2{font-size:43px;margin:18px 0}.sheet p{font-size:16px;line-height:1.55;margin:12px 0}.sheet .eyebrow{font-size:11px}.sheet .folio{position:absolute;bottom:12mm;left:17mm;right:17mm;border-top:1px solid #9b8d78;padding-top:8px;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}
+.sheet .coverimg{width:100%;height:154mm;object-fit:cover;object-position:center 43%;margin:12px 0}
+.sheet .printimg{width:100%;height:120mm;object-fit:cover;object-position:center 35%;margin:14px 0}
+.sheet .print-row{padding:10px 0;border-bottom:1px solid #c9c0ae}.sheet .print-row b{font-size:19px}.sheet .print-row p{font-size:14px;margin:3px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="shell nav">
+<a class="logo" href="index.html">Go <span>Limitless</span></a>
+<nav aria-label="Page navigation"><a href="#story" data-i="storyNav">Our story</a><a href="#purpose" data-i="purposeNav">Our purpose</a><a href="#partners" data-i="partnerNav">Partners</a><a href="#contact" data-i="contactNav">Contact</a></nav>
+<div class="lang" aria-label="Language"><button id="en" class="active" onclick="setLang('en')">EN</button><button id="fr" onclick="setLang('fr')">FR</button></div>
+</div></header>
+<main id="top">
+<div class="hero"><div class="hero-inner">
+<div class="hero-copy"><div class="kicker" data-i="kicker">I AM LIMITLESS · Expedition 2027</div>
+<h1 data-i="hero">Sahara<br><em>Cycling</em><br>Expedition</h1>
+<p class="intro" data-i="intro">A journey with Baki, from Morocco towards Mauritania. Cycling for animal welfare and greater access to sport in our local community.</p>
+<div class="actions"><a class="btn primary" href="#partners" data-i="become">Become a partner ↗</a><a class="btn outline" id="download" href="assets/go-limitless-sponsorship-2027-en.pdf" download data-i="download">↓ Sponsorship pack</a></div>
+</div>
+<div class="hero-photo"><img src="assets/danielle-baki-sahara.webp" alt="Dannii and Baki together at sunset"><div class="photo-tag">Dannii &amp; Baki · Morocco</div></div>
+</div></div>
+<div class="stats"><div class="shell stat-grid"><div class="stat"><strong>~1,500 km</strong><small data-i="distance">Planned distance</small></div><div class="stat"><strong data-i="march">March 2027</strong><small data-i="departure">Target departure</small></div><div class="stat"><strong>Tamraght</strong><small data-i="morocco">Morocco · Start</small></div></div></div>
+<section class="block" id="story"><div class="shell story">
+<div><div class="story-image"><img src="assets/danielle-founder-coach.jpeg" alt="Dannii at the Limitless dojo"></div><div class="caption" data-i="founderCap">Dannii Askari · Founder & coach</div></div>
+<div class="copy"><div class="eyebrow" data-i="storyLabel">The founder</div><h2 data-i="storyTitle">It started on a rooftop.</h2>
+<p data-i="story1">I’m Dannii Askari, a British endurance coach who has called Morocco home for around ten years. I have over 15 years of coaching experience, from bodybuilding to endurance and functional fitness.</p>
+<p data-i="story2">After years of knee injuries and surgery, I started training on a rooftop with a few second-hand mats. That was the beginning of Go Limitless.</p>
+<p data-i="story3">The Moroccan community has shaped my life. Through Limitless Next Gen, I want to give more local women and young people access to sport, coaching and adventure.</p>
+</div></div></section>
+<section class="block dark" id="purpose"><div class="shell"><div class="eyebrow" data-i="purposeLabel">Limitless Next Gen</div><h2 data-i="purposeTitle">Why we ride.</h2>
+<div class="purpose">
+<article><h3 data-i="animalTitle">Animal welfare</h3><p data-i="animalText">Use the expedition to raise funds and awareness for animal welfare.</p></article>
+<article><h3 data-i="communityTitle">Local opportunity</h3><p data-i="communityText">Support grassroots sport and create more opportunities for women and young people in Morocco.</p></article>
+<article><h3>Kilimanjaro</h3><p data-i="kiliText">Our fundraising goal is to fund a place for one Moroccan local to join Dannii on the June 2027 expedition.</p></article>
+</div></div></section>
+<section class="block" id="journey"><div class="shell"><div class="eyebrow" data-i="calendarLabel">The 2027 journey</div><h2 data-i="calendarTitle">Two adventures. One purpose.</h2>
+<div class="calendar">
+<article class="event"><img src="assets/danielle-baki-sahara.webp" alt="Dannii and Baki"><div><div class="eyebrow" data-i="march">March 2027</div><h3 data-i="heroShort">Sahara cycling</h3><p data-i="saharaText">A planned long-distance touring ride towards Mauritania.</p></div></article>
+<article class="event"><img src="assets/kilimanjaro-2027.jpg" alt="Mount Kilimanjaro"><div><div class="eyebrow" data-i="june">June 2027</div><h3>Kilimanjaro</h3><p data-i="kiliText">Our fundraising goal is to fund a place for one Moroccan local to join Dannii on the June 2027 expedition.</p></div></article>
+</div></div></section>
+<section class="block" id="partners" style="border-top:1px solid var(--line)"><div class="shell"><div class="eyebrow" data-i="partnerNav">Partners</div><h2 data-i="partnerTitle">Be part of the journey.</h2><p data-i="partnerIntro">We’re looking for partners who can support a specific part of the expedition.</p>
+<div class="cards">
+<article class="card"><span class="num">01</span><h3 data-i="bikeTitle">Cycling partner</h3><p data-i="bikeText">A reliable touring bicycle, pannier mounts and servicing for long-distance travel.</p></article>
+<article class="card"><span class="num">02</span><h3 data-i="campTitle">Camping partner</h3><p data-i="campText">A lightweight tent, sleeping bag, mat and practical camping equipment.</p></article>
+<article class="card"><span class="num">03</span><h3 data-i="bagTitle">Bikepacking partner</h3><p data-i="bagText">Durable panniers and weather-resistant bags for expedition equipment.</p></article>
+<article class="card"><span class="num">04</span><h3 data-i="dogTitle">Baki’s partner</h3><p data-i="dogText">A suitable dog trailer, travel harness and supplies, subject to veterinary advice.</p></article>
+<article class="card"><span class="num">05</span><h3 data-i="localTitle">Community partner</h3><p data-i="localText">Help fund the proposed place for a Moroccan participant on the Kilimanjaro expedition.</p></article>
+<article class="card"><span class="num">06</span><h3 data-i="logTitle">Expedition partner</h3><p data-i="logText">Support with travel logistics, accommodation or on-the-ground assistance.</p></article>
+</div></div></section>
+<section class="block dark"><div class="shell story"><div><div class="eyebrow" data-i="offerLabel">The partnership</div><h2 data-i="offerTitle">What you receive.</h2></div><div class="copy"><p data-i="offerText">Dannii can wear your branding, feature your equipment during preparation and share the journey through Instagram reels, stories and expedition updates.</p><p data-i="offerMore">We can agree on content, timing and usage together. Longer-term partnerships across the 2027 adventures are welcome.</p><p>Instagram · @dannii_askari · @ridewithbaki</p></div></div></section>
+<section class="contact" id="contact"><div class="shell"><div><h2 data-i="contactTitle">Let’s talk.</h2><p data-i="contactText">Discuss a partnership with Dannii and Limitless Next Gen.</p></div><a class="btn primary" href="https://wa.me/212728816850?text=Bonjour%2C%20je%20souhaite%20discuter%20d%27un%20partenariat%20avec%20Go%20Limitless." data-i="whatsapp">WhatsApp ↗</a></div></section>
+</main>
+<footer><div class="shell"><span>Go Limitless · Limitless Next Gen</span><span>Tamraght · Agadir · Morocco</span></div></footer>
+<div class="print-pack">
+<div class="sheet dark"><div class="eyebrow">GO LIMITLESS · LIMITLESS NEXT GEN</div><h2 data-i="printTitle">Sahara Cycling Expedition</h2><p data-i="printSub">Sponsorship pack · March 2027</p><img class="coverimg" src="assets/danielle-baki-sahara.webp" alt=""><p data-i="intro">A journey with Baki, from Morocco towards Mauritania.</p><div class="folio">I AM LIMITLESS 2027 · 01</div></div>
+<div class="sheet"><div class="eyebrow" data-i="storyLabel">The founder</div><h2 data-i="storyTitle">It started on a rooftop.</h2><img class="printimg" src="assets/danielle-founder-coach.jpeg" alt=""><p data-i="story1"></p><p data-i="story2"></p><p data-i="story3"></p><div class="folio">GO LIMITLESS · 02</div></div>
+<div class="sheet"><div class="eyebrow" data-i="calendarLabel">The 2027 journey</div><h2 data-i="heroShort">Sahara cycling</h2>
+<div class="print-row"><b>~1,500 km</b><p data-i="distance"></p></div><div class="print-row"><b data-i="march">March 2027</b><p data-i="departure"></p></div><div class="print-row"><b>Tamraght → Mauritania</b><p data-i="saharaText"></p></div>
+<img class="printimg" src="assets/kilimanjaro-2027.jpg" alt=""><p data-i="kiliText"></p><div class="folio">EXPEDITION PLAN · 03</div></div>
+<div class="sheet"><div class="eyebrow">Limitless Next Gen</div><h2 data-i="purposeTitle">Why we ride.</h2>
+<div class="print-row"><b data-i="animalTitle"></b><p data-i="animalText"></p></div><div class="print-row"><b data-i="communityTitle"></b><p data-i="communityText"></p></div><img class="printimg" src="assets/limitless-women-event-full.jpeg" alt=""><p data-i="kiliText"></p><div class="folio">COMMUNITY · 04</div></div>
+<div class="sheet"><div class="eyebrow" data-i="partnerNav">Partners</div><h2 data-i="partnerTitle">Be part of the journey.</h2>
+<div class="print-row"><b data-i="bikeTitle"></b><p data-i="bikeText"></p></div><div class="print-row"><b data-i="campTitle"></b><p data-i="campText"></p></div><div class="print-row"><b data-i="bagTitle"></b><p data-i="bagText"></p></div><div class="print-row"><b data-i="dogTitle"></b><p data-i="dogText"></p></div><div class="print-row"><b data-i="localTitle"></b><p data-i="localText"></p></div><div class="print-row"><b data-i="logTitle"></b><p data-i="logText"></p></div><div class="folio">PARTNERSHIPS · 05</div></div>
+<div class="sheet dark"><div class="eyebrow" data-i="offerLabel">The partnership</div><h2 data-i="offerTitle">What you receive.</h2><p data-i="offerText"></p><p data-i="offerMore"></p><h2 data-i="contactTitle">Let’s talk.</h2><p>Dannii Askari · Go Limitless &amp; Limitless Next Gen</p><p>Instagram · @dannii_askari<br>Instagram · @ridewithbaki<br>golimitless.ma<br>WhatsApp · +212 728 816 850</p><div class="folio">GO LIMITLESS · 06</div></div>
+</div>
+<script>
+const fr={
+storyNav:"Notre histoire",purposeNav:"Notre mission",partnerNav:"Partenaires",contactNav:"Contact",
+kicker:"I AM LIMITLESS · Expédition 2027",hero:"Expédition<br><em>vélo</em><br>au Sahara",intro:"Un voyage avec Baki, du Maroc vers la Mauritanie. À vélo pour la protection animale et l’accès au sport dans notre communauté.",become:"Devenir partenaire ↗",download:"↓ Dossier de partenariat",
+distance:"Distance prévue",march:"Mars 2027",departure:"Départ prévu",morocco:"Maroc · Départ",founderCap:"Dannii Askari · Fondatrice et coach",storyLabel:"La fondatrice",storyTitle:"Tout a commencé sur un toit-terrasse.",
+story1:"Je suis Dannii Askari, coach britannique spécialisée en endurance. Le Maroc est mon foyer depuis une dizaine d’années. J’ai plus de 15 ans d’expérience en coaching, du bodybuilding à l’endurance et à la préparation physique.",
+story2:"Après des années de blessures aux genoux et des opérations, j’ai commencé à m’entraîner sur un toit-terrasse avec quelques tapis de seconde main. C’était le début de Go Limitless.",
+story3:"La communauté marocaine a façonné ma vie. Avec Limitless Next Gen, je souhaite donner à davantage de femmes et de jeunes l’accès au sport, au coaching et à l’aventure.",
+purposeLabel:"Limitless Next Gen",purposeTitle:"Pourquoi nous roulons.",animalTitle:"Protection animale",animalText:"Profiter de l’expédition pour collecter des fonds et sensibiliser à la protection animale.",communityTitle:"Opportunités locales",communityText:"Soutenir le sport de proximité et créer davantage d’opportunités pour les femmes et les jeunes au Maroc.",kiliText:"Notre objectif est de financer la participation d’une personne de la communauté marocaine à l’expédition au Kilimandjaro en juin 2027.",
+calendarLabel:"Le parcours 2027",calendarTitle:"Deux aventures, une mission.",heroShort:"À vélo au Sahara",saharaText:"Un voyage à vélo longue distance prévu en direction de la Mauritanie.",june:"Juin 2027",
+partnerTitle:"Participez à l’aventure.",partnerIntro:"Nous recherchons des partenaires pour soutenir une partie précise de l’expédition.",bikeTitle:"Partenaire vélo",bikeText:"Un vélo de voyage fiable, des fixations pour sacoches et un entretien adapté aux longues distances.",campTitle:"Partenaire camping",campText:"Une tente légère, un sac de couchage, un matelas et du matériel de camping.",bagTitle:"Partenaire bagagerie",bagText:"Des sacoches robustes et résistantes aux intempéries pour le matériel.",dogTitle:"Partenaire de Baki",dogText:"Une remorque adaptée au chien, un harnais et des fournitures, selon les conseils vétérinaires.",localTitle:"Partenaire communautaire",localText:"Aider à financer la place envisagée pour une personne marocaine au Kilimandjaro.",logTitle:"Partenaire expédition",logText:"Un soutien pour la logistique, l’hébergement ou l’assistance sur place.",
+offerLabel:"Le partenariat",offerTitle:"Ce que vous recevez.",offerText:"Dannii peut porter votre marque, présenter votre matériel pendant la préparation et partager le voyage dans des reels, stories et nouvelles de l’expédition.",offerMore:"Nous pouvons définir ensemble les contenus, le calendrier et les droits d’utilisation. Les partenariats sur plusieurs aventures en 2027 sont les bienvenus.",contactTitle:"Échangeons.",contactText:"Parlez de votre partenariat avec Dannii et Limitless Next Gen.",whatsapp:"WhatsApp ↗",printTitle:"Expédition vélo au Sahara",printSub:"Dossier de partenariat · Mars 2027"
+};
+const phrases={};document.querySelectorAll('[data-i]').forEach(el=>{if(el.innerHTML.trim()&&!phrases[el.dataset.i])phrases[el.dataset.i]=el.innerHTML});document.querySelectorAll('[data-i]').forEach(el=>{if(!el.innerHTML.trim())el.innerHTML=phrases[el.dataset.i]||''});const originals=new Map();document.querySelectorAll('[data-i]').forEach(el=>originals.set(el,el.innerHTML));
+let current='en';
+function setLang(l){current=l;document.documentElement.lang=l;originals.forEach((v,el)=>{el.innerHTML=l==='fr'?(fr[el.dataset.i]||v):v});document.getElementById('en').classList.toggle('active',l==='en');document.getElementById('fr').classList.toggle('active',l==='fr');}
+const lang=new URLSearchParams(location.search).get('lang');if(lang==='fr')setLang('fr');
+const packs={en:'assets/go-limitless-sponsorship-2027-en.pdf',fr:'assets/go-limitless-sponsorship-2027-fr.pdf'};
+function updateDownload(){const a=document.getElementById('download');a.href=packs[current];a.download='Go-Limitless-Sponsorship-2027-'+current.toUpperCase()+'.pdf'}
+const originalSetLang=setLang;setLang=function(l){originalSetLang(l);updateDownload()};updateDownload();
+</script>
+</body></html>
